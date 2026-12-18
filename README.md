@@ -1,5 +1,6 @@
 # js-for-playwright
 
+## Syllabus
 1. Variables and data types
 2. Conditions and loops
 3. Functions and arrow functions
